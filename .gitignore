@@ -1,0 +1,15 @@
+# Created by https://www.toptal.com/developers/gitignore/api/platformio,arduino,esp32
+# Edit at https://www.toptal.com/developers/gitignore?templates=platformio,arduino,esp32
+
+#!! ERROR: arduino is undefined. Use list command to see defined gitignore types !!#
+
+#!! ERROR: esp32 is undefined. Use list command to see defined gitignore types !!#
+
+### PlatformIO ###
+.pioenvs
+.piolibdeps
+.clang_complete
+.gcc-flags.json
+.pio
+
+# End of https://www.toptal.com/developers/gitignore/api/platformio,arduino,esp32
